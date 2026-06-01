@@ -1,0 +1,18 @@
+[
+    {
+        "question": "什么是 RAG？",
+        "grading_notes": "检索增强生成，结合检索和生成"
+    },
+    {
+        "question": "RAG 的优势是什么？",
+        "grading_notes": "提高准确性、减少幻觉、支持知识更新"
+    },
+    {
+        "question": "RAG 系统的核心组件有哪些？",
+        "grading_notes": "检索器、生成器、向量数据库"
+    },
+    {
+        "question": "如何评估 RAG 系统的性能？",
+        "grading_notes": "使用 Ragas 指标：忠实度、答案相关性、上下文精确度"
+    }
+]
